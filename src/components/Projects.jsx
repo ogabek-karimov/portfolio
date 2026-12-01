@@ -194,7 +194,7 @@ function Projects() {
         >
           <div className="projects-track" ref={trackRef} style={trackStyle} onTransitionEnd={handleTransitionEnd}>
             {loopedProjects.map((project, i) => (
-              <ProjectCard project={project} dict={dict} key={`${project.code}-${i}`} />
+              <ProjectCard project={project} dict={dict} key={`${project.id}-${i}`} />
             ))}
           </div>
         </div>

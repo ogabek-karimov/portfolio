@@ -1,11 +1,14 @@
 import { brandIcons } from '../data/brandIcons'
+import { PosterMock, RecoveryMock } from './ProjectPreviews'
 import './ProjectCard.css'
 
 // Address shown in the card's browser bar.
 function siteLabel(project) {
+  if (project.label) return project.label
   if (!project.demo) return 'Telegram'
   if (project.demo.startsWith('/')) return `ogabek-karimov.github.io${project.demo}`
-  return new URL(project.demo).host
+  const url = new URL(project.demo)
+  return `${url.host}${url.pathname}`.replace(/\/$/, '')
 }
 
 function BotChatMock({ chat, icon }) {
@@ -67,6 +70,10 @@ function ProjectCard({ project, dict }) {
         <a href={project.demo} target="_blank" rel="noreferrer" className="project-thumb-link">
           <img src={project.image} alt={project.title} className="project-thumb" draggable={false} />
         </a>
+      ) : project.preview === 'recovery' ? (
+        <RecoveryMock mock={project.mock} title={project.title} />
+      ) : project.preview === 'poster' ? (
+        <PosterMock />
       ) : project.chat ? (
         <BotChatMock chat={project.chat} icon={project.icon} />
       ) : (
@@ -82,22 +89,26 @@ function ProjectCard({ project, dict }) {
             <span key={tag}>{tag}</span>
           ))}
         </div>
-        <div className="project-links">
-          {project.demo && (
-            <a href={project.demo} target="_blank" rel="noreferrer" className="btn project-btn project-btn-demo">
-              {dict.projects.liveDemo}
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M7 17 17 7 M8 7h9v9" />
-              </svg>
-            </a>
-          )}
-          <a href={project.code} target="_blank" rel="noreferrer" className="btn project-btn project-btn-code">
-            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
-              <path d={brandIcons.github} />
-            </svg>
-            {dict.projects.github}
-          </a>
-        </div>
+        {(project.demo || project.code) && (
+          <div className="project-links">
+            {project.demo && (
+              <a href={project.demo} target="_blank" rel="noreferrer" className="btn project-btn project-btn-demo">
+                {dict.projects.liveDemo}
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7 M8 7h9v9" />
+                </svg>
+              </a>
+            )}
+            {project.code && (
+              <a href={project.code} target="_blank" rel="noreferrer" className="btn project-btn project-btn-code">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d={brandIcons.github} />
+                </svg>
+                {dict.projects.github}
+              </a>
+            )}
+          </div>
+        )}
       </div>
     </div>
   )

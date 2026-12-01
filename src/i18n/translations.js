@@ -82,6 +82,37 @@ const translations = {
       backLink: '← Bosh sahifaga qaytish',
       items: [
         {
+          title: 'Sarfly',
+          desc: "Xarajatlar, mashina, nasiya va uy ta'miri hisobini bitta joyda yuritadigan Android/iOS ilova: oylik hisobot, kategoriyalar bo'yicha tahlil, qarz muddatlari va qisman to'lovlar, Google orqali kirish va bulut bilan sinxronlash. O'zbek, rus va ingliz tillarida. Hozircha Play Market'ga chiqarilmagan — demoni shu yerning o'zida, brauzerda sinab ko'rishingiz mumkin.",
+        },
+        {
+          title: 'Fayl tiklovchi',
+          desc: "O'chirilgan va format qilingan fayllarni disk, fleshka va xotira kartalaridan tiklaydigan Windows dasturi. NTFS, FAT32 va exFAT tuzilmalaridan fayllarni asl nomi, papkasi va sanasi bilan topadi, chuqur skanerlashda rasm, hujjat, arxiv, audio va videolarni imzosi bo'yicha qidiradi va har birining butunligini tekshiradi. Internetsiz ishlaydi va diskka hech narsa yozmaydi.",
+          mock: {
+            scanning: 'Chuqur skanerlash · D:',
+            recover: 'Tiklash',
+            done: 'Tiklandi',
+            status: 'Yaxshi',
+            files: [
+              ['Oilaviy surat.jpg', '221 KB', 'image'],
+              ['shartnoma.pdf', '182 KB', 'doc'],
+              ['klip.mp4', '2 MB', 'video'],
+            ],
+          },
+        },
+        {
+          title: 'Bilimdon',
+          desc: "Maktab o'quvchilari uchun 2025–2026 o'quv yili darsliklari asosida tuzilgan test platformasi: sinf, fan va mavzuni tanlab, test yoki yozma rejimda bilimni mustahkamlash. 12 fan bo'yicha 3 600 dan ortiq savol, javob darhol tekshiriladi, yakunda baho va har bir savol tahlili ko'rsatiladi.",
+        },
+        {
+          title: "E'lon yaratuvchi",
+          desc: "Word fayl va rasmdan tayyor e'lon yasaydigan dastur: ism, mavzu, sana va soatni matndan o'zi ajratib oladi, rasm fonini neyron tarmoq yordamida olib tashlaydi va e'lonni o'zbek, rus, ingliz va xitoy tillarida JPG qilib beradi. Seminar, kafedra muhokamasi, himoya va yetakchi tashkilot uchun to'rtta shablon; hamma ish brauzer ichida, fayllar hech qayerga yuborilmaydi.",
+        },
+        {
+          title: 'Quest Student',
+          desc: "Dars uchun interaktiv savol-javob vositasi: Word, PDF yoki Excel fayldagi savollar raqamli kartalarga aylanadi, talaba raqam tanlaydi, o'qituvchi esa javobni bir bosishda baholaydi. Savollarni aralashtirish, ovoz chiqarib o'qish va natijani Excel hisobot qilib yuklab olish bor. Fayllar faqat brauzerda qayta ishlanadi.",
+        },
+        {
           title: 'To-Do List',
           desc: "Vazifalarni qo'shish, bajarilganini belgilash va filtrlash imkoniyatiga ega, ma'lumotlar brauzer xotirasida (localStorage) saqlanadi.",
         },
@@ -365,6 +396,37 @@ const translations = {
       backLink: '← Вернуться на главную',
       items: [
         {
+          title: 'Sarfly',
+          desc: 'Приложение для Android/iOS, где в одном месте ведётся учёт расходов, автомобиля, долгов и ремонта: месячные отчёты, аналитика по категориям, сроки возврата долгов и частичные платежи, вход через Google и синхронизация с облаком. На узбекском, русском и английском. Пока не опубликовано в Play Market — демо можно попробовать прямо здесь, в браузере.',
+        },
+        {
+          title: 'Восстановление файлов',
+          desc: 'Программа для Windows, которая восстанавливает удалённые и отформатированные файлы с дисков, флешек и карт памяти. Находит файлы в структурах NTFS, FAT32 и exFAT с исходными именами, папками и датами, а при глубоком сканировании ищет фото, документы, архивы, аудио и видео по сигнатурам и проверяет целостность каждого файла. Работает без интернета и ничего не записывает на диск.',
+          mock: {
+            scanning: 'Глубокое сканирование · D:',
+            recover: 'Восстановить',
+            done: 'Готово',
+            status: 'Хорошо',
+            files: [
+              ['Семейное фото.jpg', '221 КБ', 'image'],
+              ['договор.pdf', '182 КБ', 'doc'],
+              ['клип.mp4', '2 МБ', 'video'],
+            ],
+          },
+        },
+        {
+          title: 'Bilimdon',
+          desc: 'Тестовая платформа для школьников по учебникам 2025–2026 учебного года: выбираете класс, предмет и тему и закрепляете знания в режиме теста или письменного ответа. Более 3 600 вопросов по 12 предметам, ответ проверяется сразу, в конце — оценка и разбор каждого вопроса.',
+        },
+        {
+          title: 'Генератор объявлений',
+          desc: 'Программа, которая делает готовое объявление из Word-файла и фотографии: сама находит в тексте имя, тему, дату и время, удаляет фон фото с помощью нейросети и выдаёт объявление в JPG на узбекском, русском, английском и китайском. Четыре шаблона: семинар, заседание кафедры, защита и ведущая организация; всё работает в браузере, файлы никуда не отправляются.',
+        },
+        {
+          title: 'Quest Student',
+          desc: 'Интерактивный инструмент для занятий: вопросы из Word, PDF или Excel превращаются в пронумерованные карточки, студент выбирает номер, а преподаватель оценивает ответ в один клик. Есть перемешивание вопросов, озвучивание и выгрузка результатов в Excel. Файлы обрабатываются только в браузере.',
+        },
+        {
           title: 'To-Do List',
           desc: 'Позволяет добавлять задачи, отмечать выполненные и фильтровать их, данные сохраняются в памяти браузера (localStorage).',
         },
@@ -646,6 +708,37 @@ const translations = {
       allSubtitle: 'Everything I have built, with live demos and source code',
       backLink: '← Back to home',
       items: [
+        {
+          title: 'Sarfly',
+          desc: 'An Android/iOS app for tracking expenses, car costs, debts and home renovation in one place: monthly reports, category breakdowns, debt due dates and partial payments, Google sign-in and cloud sync. Available in Uzbek, Russian and English. Not yet released on Google Play — try the demo right here in your browser.',
+        },
+        {
+          title: 'File Recovery',
+          desc: "A Windows app that recovers deleted and formatted files from drives, USB sticks and memory cards. It finds files in NTFS, FAT32 and exFAT structures with their original names, folders and dates; deep scan searches for photos, documents, archives, audio and video by signature and checks every file's integrity. Works offline and never writes to the scanned drive.",
+          mock: {
+            scanning: 'Deep scan · D:',
+            recover: 'Recover',
+            done: 'Recovered',
+            status: 'Good',
+            files: [
+              ['family-photo.jpg', '221 KB', 'image'],
+              ['contract.pdf', '182 KB', 'doc'],
+              ['clip.mp4', '2 MB', 'video'],
+            ],
+          },
+        },
+        {
+          title: 'Bilimdon',
+          desc: 'A test platform for school students built on the 2025–2026 textbooks: pick a grade, subject and topic and practice in multiple-choice or written mode. Over 3,600 questions across 12 subjects, instant answer checking, and a final grade with a review of every question.',
+        },
+        {
+          title: 'Announcement Generator',
+          desc: 'Turns a Word file and a photo into a finished announcement: pulls the name, topic, date and time from the text, removes the photo background with a neural network and exports the announcement as JPG in Uzbek, Russian, English and Chinese. Four templates — seminar, department meeting, defense and lead organization; everything runs in the browser and files never leave the device.',
+        },
+        {
+          title: 'Quest Student',
+          desc: 'An interactive classroom tool: questions from Word, PDF or Excel become numbered cards, a student picks a number and the teacher grades the answer in one click. Includes question shuffling, read-aloud and an Excel results export. Files are processed only in the browser.',
+        },
         {
           title: 'To-Do List',
           desc: 'Add tasks, mark them done and filter them; everything is saved in the browser (localStorage).',

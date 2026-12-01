@@ -24,7 +24,7 @@ function ProjectsPage() {
 
         <div className="projects-grid">
           {projects.map((project) => (
-            <ProjectCard project={project} dict={dict} key={project.code} />
+            <ProjectCard project={project} dict={dict} key={project.id} />
           ))}
         </div>
       </div>
