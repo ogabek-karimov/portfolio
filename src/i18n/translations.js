@@ -35,7 +35,7 @@ const translations = {
       title: 'Men haqimda',
       p1: "Men interfeysni shunchaki yasab qo'ymayman, uni oxirigacha sayqallayman. Yaxshi mahsulot bilan ajoyib mahsulot o'rtasidagi farq mayda tafsilotlarda: tezlik, aniq joylashuv, silliq animatsiya va qulay boshqaruv. Mening e'tiborim aynan shularda.",
       p2: "Loyihani boshidan oxirigacha o'z zimmamga olaman: g'oyadan tortib har qanday qurilmaga moslangan tayyor mahsulotgacha. Men uchun vazifa mahsulotni topshirish bilan emas, uning muammosiz ishlashi bilan yakunlanadi.",
-      p3: "Muammo chiqsa, bahona emas, yechim izlayman. Yangi texnologiyalarni o'rganishni va murakkab masalalarni sodda, tushunarli usullar bilan hal qilishni yoqtiraman.",
+      p3: "Muammo chiqsa, bahona emas, yechim izlayman. Bir joyda to'xtab qolmayman: veb bilan cheklanmay, sun'iy intellektni yordamchi qilib mobil ilova va kompyuter dasturlarini ham yaratdim va ularni haqiqiy, ishlaydigan mahsulotgacha yetkazdim. Endi navbatdagi maqsadim — bu yo'nalishlarni chuqur egallab, bunday loyihalarni to'liq o'zim yozish. Murakkab masalani sodda va tushunarli yechimga aylantirish — men eng yoqtiradigan ish.",
     },
     skills: {
       title: "Ko'nikmalar",
@@ -349,7 +349,7 @@ const translations = {
       title: 'О себе',
       p1: 'Я не просто собираю интерфейс, а довожу его до совершенства. Хороший продукт от превосходного отделяют мелочи: скорость, точная вёрстка, плавная анимация и удобное управление. Именно на них сосредоточено моё внимание.',
       p2: 'Беру проект на себя от начала до конца: от идеи до готового продукта, адаптированного под любое устройство. Для меня задача выполнена не в момент сдачи, а когда продукт стабильно работает без сбоев.',
-      p3: 'Когда возникает проблема, я ищу решение, а не оправдания. Люблю осваивать новые технологии и справляться со сложными задачами простыми и понятными способами.',
+      p3: 'Когда возникает проблема, я ищу решение, а не оправдания. Я не останавливаюсь на одном месте: не ограничиваясь вебом, с помощью искусственного интеллекта создал мобильное приложение и программы для компьютера и довёл их до настоящих, работающих продуктов. Моя следующая цель — глубоко освоить эти направления и писать такие проекты полностью самостоятельно. Превращать сложную задачу в простое и понятное решение — то, что я люблю больше всего.',
     },
     skills: {
       title: 'Навыки',
@@ -662,7 +662,7 @@ const translations = {
       title: 'About me',
       p1: "I don't just build an interface; I polish it to the last detail. The difference between a good product and a great one lies in the small things: speed, precise layout, smooth animation and effortless controls. That's exactly where my focus goes.",
       p2: "I take full ownership of every project, from the first idea to a finished product adapted to every device. For me, the job isn't done at delivery; it's done when the product runs without a hitch.",
-      p3: 'When a problem comes up, I look for a way forward, not excuses. I love learning new technologies and tackling complex challenges in simple, clear ways.',
+      p3: "When a problem comes up, I look for a way forward, not excuses. I don't stand still: going beyond the web, I built a mobile app and desktop programs with AI as my assistant and took them all the way to real, working products. My next goal is to master these areas in depth and build such projects entirely on my own. Turning a complex problem into a simple, clear solution is what I enjoy most.",
     },
     skills: {
       title: 'Skills',
