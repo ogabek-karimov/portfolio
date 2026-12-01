@@ -8,6 +8,8 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+# Sarfly's web build keeps its icon fonts under assets/node_modules; they must ship.
+!public/projects/sarfly/assets/node_modules/
 dist
 dist-ssr
 *.local
